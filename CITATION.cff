@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+type: software
+title: "qudit_ebm: code and results of 'Energy-based generative modelling with a qudit'"
+authors:
+  - family-names: "Płodzień"
+    given-names: "Marcin"
+    orcid: "https://orcid.org/0000-0002-0835-1644"
+version: "1.0.0"
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/MarcinPlodzien/qudit-energy-based-generative-model"
+keywords:
+  - qudit
+  - energy-based model
+  - quantum machine learning
+  - generative model
+  - JAX
+preferred-citation:
+  type: article
+  title: "Energy-based generative modelling with a qudit"
+  authors:
+    - family-names: "Płodzień"
+      given-names: "Marcin"
+      orcid: "https://orcid.org/0000-0002-0835-1644"
+  year: 2026
+  notes: "arXiv identifier to be added after submission"

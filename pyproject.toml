@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qudit-ebm"
+version = "1.0.0"
+description = "Energy-based generative modelling with a qudit: code and stored results of the paper"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Marcin Płodzień"}]
+keywords = ["qudit", "energy-based model", "quantum machine learning", "generative model", "jax"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "quimerajax @ git+https://github.com/MarcinPlodzien/Quimera.jax.git@67a6bbce0ed5e79e8ef30df1b04ad9b545dce495",
+    "jax>=0.11",
+    "numpy>=2.1",
+    "scipy>=1.15",
+    "optax>=0.2.6",
+    "scikit-learn>=1.6",
+    "matplotlib>=3.10",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+dist/
+# Data sets are downloaded by scripts/prepare_datasets.py and not committed
+data/raw/
+data/*.npz
+
+# Outputs of local notebook runs (figures, results and logs); the stored results are in results/ and figures/
+notebooks/output/
