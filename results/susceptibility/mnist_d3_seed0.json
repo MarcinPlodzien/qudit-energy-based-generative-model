@@ -1,0 +1,160 @@
+{
+ "d": 3,
+ "images_per_class": 30,
+ "not_converged": 0,
+ "mean_eigenvalues_test_images": [
+  1.192974570514999,
+  1.103639079842121,
+  0.7738375295900356,
+  0.6983102597838498
+ ],
+ "mean_over_classes": {
+  "variance_measured": 6.511805426209857,
+  "variance_linear_response": 4.423489513150014,
+  "directions_measured": 3.174742970989018,
+  "directions_linear_response": 2.901860255939212,
+  "largest_eigenvalue": 0.9230081460811066
+ },
+ "classes": [
+  {
+   "class": 0,
+   "variance_measured": 12.744897138167506,
+   "variance_linear_response": 4.530068943678457,
+   "directions_measured": 2.755746567608517,
+   "directions_linear_response": 2.643963963058768,
+   "largest_eigenvalue": 0.9431391795238977,
+   "mean_eigenvalues": [
+    0.9431391795238976,
+    0.8622232257002916,
+    0.846540079962191,
+    0.7672866770401464
+   ]
+  },
+  {
+   "class": 1,
+   "variance_measured": 4.857301049345274,
+   "variance_linear_response": 3.020316741949425,
+   "directions_measured": 3.6358121338250413,
+   "directions_linear_response": 3.485641665788042,
+   "largest_eigenvalue": 0.8823215390965101,
+   "mean_eigenvalues": [
+    0.8823215390965101,
+    0.8767470037520609,
+    0.8200207980175466,
+    0.747914289162282
+   ]
+  },
+  {
+   "class": 2,
+   "variance_measured": 7.103008109794968,
+   "variance_linear_response": 8.608138054830118,
+   "directions_measured": 2.836691868313173,
+   "directions_linear_response": 1.8025610076855432,
+   "largest_eigenvalue": 0.9755793319917244,
+   "mean_eigenvalues": [
+    0.9755793319917244,
+    0.8955891651741393,
+    0.8290264503910162,
+    0.7934832120224008
+   ]
+  },
+  {
+   "class": 3,
+   "variance_measured": 5.667818050917246,
+   "variance_linear_response": 3.890658937165815,
+   "directions_measured": 3.4032816006077935,
+   "directions_linear_response": 3.157764876244256,
+   "largest_eigenvalue": 0.9215995794735393,
+   "mean_eigenvalues": [
+    0.9215995794735393,
+    0.8857749634278204,
+    0.8188141924061011,
+    0.7837586962378438
+   ]
+  },
+  {
+   "class": 4,
+   "variance_measured": 6.9271939431566345,
+   "variance_linear_response": 4.465222035670343,
+   "directions_measured": 3.214041533996881,
+   "directions_linear_response": 3.4059093041818653,
+   "largest_eigenvalue": 0.9024808777490164,
+   "mean_eigenvalues": [
+    0.9024808777490161,
+    0.8648398678928058,
+    0.8388261874335113,
+    0.7841566867766913
+   ]
+  },
+  {
+   "class": 5,
+   "variance_measured": 7.171811537643567,
+   "variance_linear_response": 5.826109793384276,
+   "directions_measured": 3.187437329024767,
+   "directions_linear_response": 2.7117771541873728,
+   "largest_eigenvalue": 0.9488990280666295,
+   "mean_eigenvalues": [
+    0.9488990280666296,
+    0.9302917313408078,
+    0.838768864588247,
+    0.7272478651049245
+   ]
+  },
+  {
+   "class": 6,
+   "variance_measured": 6.34230654190322,
+   "variance_linear_response": 5.008156040730972,
+   "directions_measured": 2.375534842863981,
+   "directions_linear_response": 2.5470688139984103,
+   "largest_eigenvalue": 0.9492805085531791,
+   "mean_eigenvalues": [
+    0.9492805085531792,
+    0.878635356807041,
+    0.8438753561880495,
+    0.7677012916640903
+   ]
+  },
+  {
+   "class": 7,
+   "variance_measured": 3.2503683457082535,
+   "variance_linear_response": 3.113587967421801,
+   "directions_measured": 3.3424531271853444,
+   "directions_linear_response": 2.669949873450722,
+   "largest_eigenvalue": 0.9190032855706451,
+   "mean_eigenvalues": [
+    0.9190032855706455,
+    0.8464031394860692,
+    0.7902414021355691,
+    0.6656787307663673
+   ]
+  },
+  {
+   "class": 8,
+   "variance_measured": 4.231513621228115,
+   "variance_linear_response": 2.969383852089597,
+   "directions_measured": 3.4482287278179617,
+   "directions_linear_response": 3.2706550213759162,
+   "largest_eigenvalue": 0.9004650493555635,
+   "mean_eigenvalues": [
+    0.9004650493555634,
+    0.8344339665461294,
+    0.8285256990589956,
+    0.7420589572472279
+   ]
+  },
+  {
+   "class": 9,
+   "variance_measured": 6.8218359242337865,
+   "variance_linear_response": 2.803252764579336,
+   "directions_measured": 3.5482019786467167,
+   "directions_linear_response": 3.3233108794212276,
+   "largest_eigenvalue": 0.8873130814303593,
+   "mean_eigenvalues": [
+    0.887313081430359,
+    0.860984126454179,
+    0.8070448056140604,
+    0.7118076894711661
+   ]
+  }
+ ]
+}

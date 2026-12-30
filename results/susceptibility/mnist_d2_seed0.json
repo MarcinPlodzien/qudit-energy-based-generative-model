@@ -1,0 +1,138 @@
+{
+ "d": 2,
+ "images_per_class": 30,
+ "not_converged": 0,
+ "mean_eigenvalues_test_images": [
+  1.0048480364465453,
+  0.8360271766084658
+ ],
+ "mean_over_classes": {
+  "variance_measured": 3.2286383632195297,
+  "variance_linear_response": 1.197974212693237,
+  "directions_measured": 1.6336315304879487,
+  "directions_linear_response": 1.7837879745047402,
+  "largest_eigenvalue": 0.8332444813653661
+ },
+ "classes": [
+  {
+   "class": 0,
+   "variance_measured": 0.7028260894061212,
+   "variance_linear_response": 0.5817780092624215,
+   "directions_measured": 2.040610754874023,
+   "directions_linear_response": 1.919863666048509,
+   "largest_eigenvalue": 0.7449279364113927,
+   "mean_eigenvalues": [
+    0.7449279364113927,
+    0.6788550284677908
+   ]
+  },
+  {
+   "class": 1,
+   "variance_measured": 0.7478949963880548,
+   "variance_linear_response": 0.8135608166753605,
+   "directions_measured": 2.0436176286462504,
+   "directions_linear_response": 1.943823288957443,
+   "largest_eigenvalue": 0.7893992229799264,
+   "mean_eigenvalues": [
+    0.7893992229799264,
+    0.7392921568424183
+   ]
+  },
+  {
+   "class": 2,
+   "variance_measured": 3.617011003772313,
+   "variance_linear_response": 1.0201124194309303,
+   "directions_measured": 1.550714500667645,
+   "directions_linear_response": 1.9702380461872429,
+   "largest_eigenvalue": 0.8140239520740504,
+   "mean_eigenvalues": [
+    0.8140239520740504,
+    0.7807736914673985
+   ]
+  },
+  {
+   "class": 3,
+   "variance_measured": 1.230550610678435,
+   "variance_linear_response": 1.032590146177512,
+   "directions_measured": 1.6483626049883429,
+   "directions_linear_response": 1.7585146558209876,
+   "largest_eigenvalue": 0.8398663282628451,
+   "mean_eigenvalues": [
+    0.8398663282628451,
+    0.7333993759094983
+   ]
+  },
+  {
+   "class": 4,
+   "variance_measured": 7.235115940763423,
+   "variance_linear_response": 1.0504529667939158,
+   "directions_measured": 1.3343644088345135,
+   "directions_linear_response": 1.7393397465951514,
+   "largest_eigenvalue": 0.8431267818307209,
+   "mean_eigenvalues": [
+    0.8431267818307209,
+    0.7318291848204012
+   ]
+  },
+  {
+   "class": 5,
+   "variance_measured": 2.404553427137548,
+   "variance_linear_response": 0.8971489770036764,
+   "directions_measured": 1.715080468868258,
+   "directions_linear_response": 1.8744111928699998,
+   "largest_eigenvalue": 0.8122039511056391,
+   "mean_eigenvalues": [
+    0.8122039511056391,
+    0.7369213665393629
+   ]
+  },
+  {
+   "class": 6,
+   "variance_measured": 2.886318759756645,
+   "variance_linear_response": 1.373648750007758,
+   "directions_measured": 1.6482613211352075,
+   "directions_linear_response": 1.6650426776317373,
+   "largest_eigenvalue": 0.8761594929892275,
+   "mean_eigenvalues": [
+    0.8761594929892275,
+    0.756665866642312
+   ]
+  },
+  {
+   "class": 7,
+   "variance_measured": 4.600269091232264,
+   "variance_linear_response": 2.8724413894929786,
+   "directions_measured": 1.4089832802509892,
+   "directions_linear_response": 1.366189943463016,
+   "largest_eigenvalue": 0.9138028670140812,
+   "mean_eigenvalues": [
+    0.9138028670140815,
+    0.7253878554627701
+   ]
+  },
+  {
+   "class": 8,
+   "variance_measured": 1.8874968883291652,
+   "variance_linear_response": 1.2255531473853825,
+   "directions_measured": 1.600044165792373,
+   "directions_linear_response": 1.8947557799902008,
+   "largest_eigenvalue": 0.8476086434222885,
+   "mean_eigenvalues": [
+    0.8476086434222884,
+    0.7871815854350093
+   ]
+  },
+  {
+   "class": 9,
+   "variance_measured": 6.9743468247313265,
+   "variance_linear_response": 1.1124555047024343,
+   "directions_measured": 1.3462761708218864,
+   "directions_linear_response": 1.7057007474831147,
+   "largest_eigenvalue": 0.8513256375634898,
+   "mean_eigenvalues": [
+    0.8513256375634899,
+    0.7329195194153502
+   ]
+  }
+ ]
+}

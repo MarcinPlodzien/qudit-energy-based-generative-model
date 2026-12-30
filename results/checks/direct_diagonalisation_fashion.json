@@ -1,0 +1,44 @@
+[
+ {
+  "model": "fashion_d8_ground_seed0.npz",
+  "d": 8,
+  "state": "ground",
+  "largest_deviation_of_a_pixel": 8.93729534823251e-14,
+  "largest_deviation_of_an_energy": 4.092726157978177e-12
+ },
+ {
+  "model": "fashion_d8_ground_seed1.npz",
+  "d": 8,
+  "state": "ground",
+  "largest_deviation_of_a_pixel": 7.49678097378137e-14,
+  "largest_deviation_of_an_energy": 3.637978807091713e-12
+ },
+ {
+  "model": "fashion_d8_ground_seed2.npz",
+  "d": 8,
+  "state": "ground",
+  "largest_deviation_of_a_pixel": 8.43769498715119e-14,
+  "largest_deviation_of_an_energy": 4.774847184307873e-12
+ },
+ {
+  "model": "fashion_d8_gibbs_seed0.npz",
+  "d": 8,
+  "state": "gibbs",
+  "largest_deviation_of_a_pixel": 5.473399511402022e-14,
+  "largest_deviation_of_an_energy": 4.320099833421409e-12
+ },
+ {
+  "model": "fashion_d8_gibbs_seed1.npz",
+  "d": 8,
+  "state": "gibbs",
+  "largest_deviation_of_a_pixel": 5.4067861299245124e-14,
+  "largest_deviation_of_an_energy": 3.865352482534945e-12
+ },
+ {
+  "model": "fashion_d8_gibbs_seed2.npz",
+  "d": 8,
+  "state": "gibbs",
+  "largest_deviation_of_a_pixel": 3.630429290524262e-14,
+  "largest_deviation_of_an_energy": 3.410605131648481e-12
+ }
+]

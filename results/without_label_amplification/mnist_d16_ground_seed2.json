@@ -1,0 +1,24 @@
+{
+ "name": "mnist",
+ "d": 16,
+ "state": "ground",
+ "beta": null,
+ "g": 0.0,
+ "seed": 600,
+ "images_per_class": 50,
+ "R": 0.4619999999999999,
+ "R_of_each_class": [
+  0.32,
+  0.34,
+  0.4,
+  0.62,
+  0.64,
+  0.6,
+  0.06,
+  0.62,
+  0.5,
+  0.52
+ ],
+ "limit_commuting_operators": 1.0,
+ "V": 0.6082558367064178
+}

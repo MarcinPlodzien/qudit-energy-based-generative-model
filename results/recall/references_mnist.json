@@ -1,0 +1,56 @@
+{
+ "lower": {
+  "incomplete image": {
+   "error": 42.71103160322953,
+   "accuracy": 0.61
+  },
+  "mean image": {
+   "error": 26.18578312489329,
+   "accuracy": 0.6966666666666667
+  },
+  "nearest training image": {
+   "error": 25.522704652056902,
+   "accuracy": 0.93
+  },
+  "ridge regression": {
+   "error": 17.045541805719306,
+   "accuracy": 0.9166666666666666
+  }
+ },
+ "upper": {
+  "incomplete image": {
+   "error": 37.273504549532234,
+   "accuracy": 0.69
+  },
+  "mean image": {
+   "error": 23.640113670125476,
+   "accuracy": 0.57
+  },
+  "nearest training image": {
+   "error": 23.75979607843137,
+   "accuracy": 0.83
+  },
+  "ridge regression": {
+   "error": 14.667372114117388,
+   "accuracy": 0.7966666666666666
+  }
+ },
+ "random": {
+  "incomplete image": {
+   "error": 34.930452595155714,
+   "accuracy": 0.8066666666666666
+  },
+  "mean image": {
+   "error": 22.264449378099684,
+   "accuracy": 0.7433333333333333
+  },
+  "nearest training image": {
+   "error": 9.985278021273867,
+   "accuracy": 0.9833333333333333
+  },
+  "ridge regression": {
+   "error": 3.3211018581139897,
+   "accuracy": 0.99
+  }
+ }
+}

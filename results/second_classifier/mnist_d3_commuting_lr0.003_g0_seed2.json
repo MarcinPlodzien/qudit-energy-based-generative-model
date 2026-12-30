@@ -1,0 +1,38 @@
+{
+ "name": "mnist",
+ "d": 3,
+ "state": "commuting",
+ "seed": 2,
+ "g": 0.0,
+ "R_regression": 0.242,
+ "R_network": 0.163,
+ "same_class_by_both": 0.141,
+ "V": 0.0,
+ "R_of_each_class_regression": [
+  0.66,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.9,
+  0.86
+ ],
+ "R_of_each_class_network": [
+  0.66,
+  0.0,
+  0.0,
+  0.97,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "accuracy_regression": 0.9182,
+ "accuracy_network": 0.9909,
+ "learning_rate": 0.003
+}

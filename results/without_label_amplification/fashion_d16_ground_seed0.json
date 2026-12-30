@@ -1,0 +1,24 @@
+{
+ "name": "fashion",
+ "d": 16,
+ "state": "ground",
+ "beta": null,
+ "g": 0.0,
+ "seed": 600,
+ "images_per_class": 50,
+ "R": 0.402,
+ "R_of_each_class": [
+  0.54,
+  0.2,
+  0.56,
+  0.68,
+  0.16,
+  0.54,
+  0.56,
+  0.32,
+  0.42,
+  0.04
+ ],
+ "limit_commuting_operators": 1.0,
+ "V": null
+}

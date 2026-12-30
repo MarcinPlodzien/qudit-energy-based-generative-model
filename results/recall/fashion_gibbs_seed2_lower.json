@@ -1,0 +1,43 @@
+{
+ "name": "fashion",
+ "d": 8,
+ "state": "gibbs",
+ "hidden": "lower",
+ "accuracy_original": 0.9366666666666666,
+ "accuracy_incomplete": 0.5733333333333334,
+ "accuracy_mean_image": 0.7066666666666667,
+ "error_incomplete": 91.00454620017942,
+ "error_mean_image": 36.6067674175797,
+ "steps": [
+  {
+   "step": 1,
+   "error": 58.79,
+   "accuracy": 0.787
+  },
+  {
+   "step": 3,
+   "error": 38.13,
+   "accuracy": 0.797
+  },
+  {
+   "step": 10,
+   "error": 21.43,
+   "accuracy": 0.827
+  },
+  {
+   "step": 30,
+   "error": 17.5,
+   "accuracy": 0.833
+  },
+  {
+   "step": 100,
+   "error": 17.28,
+   "accuracy": 0.837
+  },
+  {
+   "step": 200,
+   "error": 17.33,
+   "accuracy": 0.837
+  }
+ ]
+}

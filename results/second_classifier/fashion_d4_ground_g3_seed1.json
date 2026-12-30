@@ -1,0 +1,37 @@
+{
+ "name": "fashion",
+ "d": 4,
+ "state": "ground",
+ "seed": 1,
+ "g": 3.0,
+ "R_regression": 0.724,
+ "R_network": 0.546,
+ "same_class_by_both": 0.641,
+ "V": 0.29546616184091634,
+ "R_of_each_class_regression": [
+  0.92,
+  0.62,
+  0.92,
+  0.34,
+  0.41,
+  0.65,
+  0.83,
+  0.69,
+  0.86,
+  1.0
+ ],
+ "R_of_each_class_network": [
+  0.83,
+  0.85,
+  0.75,
+  0.32,
+  0.39,
+  0.14,
+  0.85,
+  0.06,
+  0.28,
+  0.99
+ ],
+ "accuracy_regression": 0.8326,
+ "accuracy_network": 0.9211
+}

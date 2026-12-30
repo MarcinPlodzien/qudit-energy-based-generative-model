@@ -1,0 +1,37 @@
+{
+ "name": "mnist",
+ "d": 4,
+ "state": "ground",
+ "seed": 2,
+ "g": 0.0,
+ "R_regression": 0.524,
+ "R_network": 0.45,
+ "same_class_by_both": 0.606,
+ "V": 0.30062018590679984,
+ "R_of_each_class_regression": [
+  0.32,
+  0.48,
+  0.71,
+  0.7,
+  0.57,
+  0.58,
+  0.4,
+  0.57,
+  0.6,
+  0.31
+ ],
+ "R_of_each_class_network": [
+  0.4,
+  0.55,
+  0.53,
+  0.87,
+  0.33,
+  0.43,
+  0.44,
+  0.42,
+  0.16,
+  0.37
+ ],
+ "accuracy_regression": 0.9182,
+ "accuracy_network": 0.9909
+}

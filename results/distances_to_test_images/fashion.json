@@ -1,0 +1,130 @@
+{
+ "ground state, g=2": [
+  {
+   "R": 0.864,
+   "V": 0.35631304373927797,
+   "pixels": {
+    "test to generated": 1.0018765041622228,
+    "generated to test": 0.9113932635272576
+   },
+   "features": {
+    "test to generated": 1.5508512798218348,
+    "generated to test": 1.2771449594299817
+   }
+  },
+  {
+   "R": 0.838,
+   "V": 0.3856973432972022,
+   "pixels": {
+    "test to generated": 1.001435146939654,
+    "generated to test": 0.987566688465022
+   },
+   "features": {
+    "test to generated": 1.510779740942529,
+    "generated to test": 1.3322565490383231
+   }
+  },
+  {
+   "R": 0.849,
+   "V": 0.39350093978690065,
+   "pixels": {
+    "test to generated": 0.986043653879667,
+    "generated to test": 0.95518119240716
+   },
+   "features": {
+    "test to generated": 1.5116212144709777,
+    "generated to test": 1.244420782022593
+   }
+  }
+ ],
+ "ground state, g=3": [
+  {
+   "R": 0.949,
+   "V": 0.32375215036258986,
+   "pixels": {
+    "test to generated": 1.0282432882114736,
+    "generated to test": 0.9225598165845914
+   },
+   "features": {
+    "test to generated": 1.5793286649816263,
+    "generated to test": 1.243124201588378
+   }
+  },
+  {
+   "R": 0.918,
+   "V": 0.3356739443164133,
+   "pixels": {
+    "test to generated": 1.0515460029989092,
+    "generated to test": 0.9799150472838041
+   },
+   "features": {
+    "test to generated": 1.5396778055295297,
+    "generated to test": 1.3110695335040459
+   }
+  },
+  {
+   "R": 0.921,
+   "V": 0.34734955161023534,
+   "pixels": {
+    "test to generated": 1.0169697650880412,
+    "generated to test": 0.946334268830529
+   },
+   "features": {
+    "test to generated": 1.529751818755604,
+    "generated to test": 1.2155601389733974
+   }
+  }
+ ],
+ "gibbs state, g=3": [
+  {
+   "R": 0.852,
+   "V": 0.47686808338054815,
+   "pixels": {
+    "test to generated": 1.0039927090817211,
+    "generated to test": 0.9868955543525523
+   },
+   "features": {
+    "test to generated": 1.4563519178188848,
+    "generated to test": 1.2979439090305809
+   }
+  },
+  {
+   "R": 0.862,
+   "V": 0.4392966588557572,
+   "pixels": {
+    "test to generated": 0.9981046135650202,
+    "generated to test": 0.9676323751068797
+   },
+   "features": {
+    "test to generated": 1.474523088497582,
+    "generated to test": 1.2669258591089045
+   }
+  },
+  {
+   "R": 0.895,
+   "V": 0.47145132955208274,
+   "pixels": {
+    "test to generated": 0.9828940030690844,
+    "generated to test": 0.975720603647591
+   },
+   "features": {
+    "test to generated": 1.4236858458175254,
+    "generated to test": 1.2572155628382042
+   }
+  }
+ ],
+ "class mean with noise": [
+  {
+   "R": 0.992,
+   "V": 0.46361874358644173,
+   "pixels": {
+    "test to generated": 1.2807547179128431,
+    "generated to test": 0.818776918413069
+   },
+   "features": {
+    "test to generated": 2.240729756162271,
+    "generated to test": 1.2756860176958174
+   }
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "name": "mnist",
+ "d": 8,
+ "state": "gibbs",
+ "seed": 0,
+ "g": 2.0,
+ "R_regression": 0.71,
+ "R_network": 0.584,
+ "same_class_by_both": 0.701,
+ "V": 0.5345892707779063,
+ "R_of_each_class_regression": [
+  0.59,
+  0.02,
+  0.88,
+  0.77,
+  0.99,
+  0.88,
+  0.61,
+  0.85,
+  0.79,
+  0.72
+ ],
+ "R_of_each_class_network": [
+  0.48,
+  0.04,
+  0.73,
+  0.77,
+  0.79,
+  0.73,
+  0.45,
+  0.8,
+  0.4,
+  0.65
+ ],
+ "accuracy_regression": 0.9182,
+ "accuracy_network": 0.9909
+}

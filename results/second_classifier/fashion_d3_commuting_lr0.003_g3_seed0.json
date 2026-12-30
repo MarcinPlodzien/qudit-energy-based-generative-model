@@ -1,0 +1,38 @@
+{
+ "name": "fashion",
+ "d": 3,
+ "state": "commuting",
+ "seed": 0,
+ "g": 3.0,
+ "R_regression": 0.119,
+ "R_network": 0.127,
+ "same_class_by_both": 0.975,
+ "V": 0.004974214272774533,
+ "R_of_each_class_regression": [
+  0.5,
+  0.0,
+  0.67,
+  0.0,
+  0.0,
+  0.02,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "R_of_each_class_network": [
+  0.5,
+  0.0,
+  0.67,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.1,
+  0.0,
+  0.0
+ ],
+ "accuracy_regression": 0.8326,
+ "accuracy_network": 0.9211,
+ "learning_rate": 0.003
+}

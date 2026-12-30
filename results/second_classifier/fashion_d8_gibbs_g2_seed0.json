@@ -1,0 +1,37 @@
+{
+ "name": "fashion",
+ "d": 8,
+ "state": "gibbs",
+ "seed": 0,
+ "g": 2.0,
+ "R_regression": 0.762,
+ "R_network": 0.655,
+ "same_class_by_both": 0.736,
+ "V": 0.5141114112821895,
+ "R_of_each_class_regression": [
+  0.68,
+  0.59,
+  0.66,
+  0.53,
+  0.73,
+  0.92,
+  0.98,
+  0.81,
+  0.87,
+  0.85
+ ],
+ "R_of_each_class_network": [
+  0.58,
+  0.5,
+  0.63,
+  0.47,
+  0.61,
+  0.56,
+  0.95,
+  0.56,
+  0.76,
+  0.93
+ ],
+ "accuracy_regression": 0.8326,
+ "accuracy_network": 0.9211
+}

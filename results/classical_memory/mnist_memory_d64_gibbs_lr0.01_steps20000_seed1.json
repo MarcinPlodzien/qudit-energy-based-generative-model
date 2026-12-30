@@ -1,0 +1,32 @@
+{
+ "name": "mnist",
+ "d": 64,
+ "state": "gibbs",
+ "seed": 1,
+ "learning_rate": 0.01,
+ "steps": 20000,
+ "beta": 0.011217419046238165,
+ "trained_parameters": 50880,
+ "final_loss": 21.642674088905398,
+ "validation_loss": 20.30145335316907,
+ "accuracy": 0.9614,
+ "accuracy_independent_classifier": 0.9173,
+ "test_images_nearest_neighbour": 5.633038546095684,
+ "runs": {
+  "g=3": {
+   "R": 0.348,
+   "V": 0.3849767754362496,
+   "distinct_images": 1000
+  },
+  "g=10": {
+   "R": 0.609,
+   "V": 0.28832593703706294,
+   "distinct_images": 1000
+  },
+  "g=40": {
+   "R": 0.742,
+   "V": 0.14726034649691772,
+   "distinct_images": 1000
+  }
+ }
+}

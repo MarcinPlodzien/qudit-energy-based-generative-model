@@ -1,0 +1,32 @@
+{
+ "name": "fashion",
+ "d": 64,
+ "state": "ground",
+ "seed": 0,
+ "learning_rate": 0.003,
+ "steps": 20000,
+ "beta": null,
+ "trained_parameters": 50880,
+ "final_loss": 28.83870357491828,
+ "validation_loss": 30.408823144231196,
+ "accuracy": 0.8072,
+ "accuracy_independent_classifier": 0.8314,
+ "test_images_nearest_neighbour": 4.833586639823654,
+ "runs": {
+  "g=3": {
+   "R": 0.454,
+   "V": 0.05257466356186972,
+   "distinct_images": 44
+  },
+  "g=10": {
+   "R": 0.474,
+   "V": 0.054472919022514846,
+   "distinct_images": 45
+  },
+  "g=40": {
+   "R": 0.467,
+   "V": 0.05446116471929079,
+   "distinct_images": 44
+  }
+ }
+}

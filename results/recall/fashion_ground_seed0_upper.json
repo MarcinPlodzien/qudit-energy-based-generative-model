@@ -1,0 +1,43 @@
+{
+ "name": "fashion",
+ "d": 8,
+ "state": "ground",
+ "hidden": "upper",
+ "accuracy_original": 0.9366666666666666,
+ "accuracy_incomplete": 0.5033333333333333,
+ "accuracy_mean_image": 0.5966666666666667,
+ "error_incomplete": 74.96415158272458,
+ "error_mean_image": 32.34987302396607,
+ "steps": [
+  {
+   "step": 1,
+   "error": 52.81,
+   "accuracy": 0.68
+  },
+  {
+   "step": 3,
+   "error": 40.16,
+   "accuracy": 0.75
+  },
+  {
+   "step": 10,
+   "error": 26.64,
+   "accuracy": 0.793
+  },
+  {
+   "step": 30,
+   "error": 18.03,
+   "accuracy": 0.817
+  },
+  {
+   "step": 100,
+   "error": 15.67,
+   "accuracy": 0.81
+  },
+  {
+   "step": 200,
+   "error": 15.42,
+   "accuracy": 0.813
+  }
+ ]
+}

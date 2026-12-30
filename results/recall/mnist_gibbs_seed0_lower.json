@@ -1,0 +1,43 @@
+{
+ "name": "mnist",
+ "d": 8,
+ "state": "gibbs",
+ "hidden": "lower",
+ "accuracy_original": 0.9933333333333333,
+ "accuracy_incomplete": 0.61,
+ "accuracy_mean_image": 0.6966666666666667,
+ "error_incomplete": 42.71103160322953,
+ "error_mean_image": 26.18578312489365,
+ "steps": [
+  {
+   "step": 1,
+   "error": 29.56,
+   "accuracy": 0.73
+  },
+  {
+   "step": 3,
+   "error": 22.83,
+   "accuracy": 0.84
+  },
+  {
+   "step": 10,
+   "error": 19.24,
+   "accuracy": 0.873
+  },
+  {
+   "step": 30,
+   "error": 20.06,
+   "accuracy": 0.88
+  },
+  {
+   "step": 100,
+   "error": 21.31,
+   "accuracy": 0.867
+  },
+  {
+   "step": 200,
+   "error": 21.43,
+   "accuracy": 0.867
+  }
+ ]
+}

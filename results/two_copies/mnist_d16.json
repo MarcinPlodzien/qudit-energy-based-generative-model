@@ -1,0 +1,86 @@
+{
+ "d": 16,
+ "g": 3.0,
+ "trajectories": 500,
+ "test_images_nearest_neighbour": 5.633,
+ "separations": [
+  {
+   "step": 0,
+   "noise_strength": 1.5,
+   "distance": 5.119274586305005,
+   "distance_in_units_of_the_test_images": 0.9088007431750409
+  },
+  {
+   "step": 50,
+   "noise_strength": 1.3433075646137835,
+   "distance": 5.371330267992178,
+   "distance_in_units_of_the_test_images": 0.9535470030165415
+  },
+  {
+   "step": 100,
+   "noise_strength": 1.2029834754324098,
+   "distance": 5.115952408562839,
+   "distance_in_units_of_the_test_images": 0.908210972583497
+  },
+  {
+   "step": 150,
+   "noise_strength": 1.077317868435824,
+   "distance": 5.160802214862593,
+   "distance_in_units_of_the_test_images": 0.9161729477831694
+  },
+  {
+   "step": 200,
+   "noise_strength": 0.9647794947756262,
+   "distance": 5.066089493788256,
+   "distance_in_units_of_the_test_images": 0.8993590438111586
+  },
+  {
+   "step": 250,
+   "noise_strength": 0.8639970623442421,
+   "distance": 4.874807560307368,
+   "distance_in_units_of_the_test_images": 0.8654016616913489
+  },
+  {
+   "step": 300,
+   "noise_strength": 0.7737425264340714,
+   "distance": 4.695015132699486,
+   "distance_in_units_of_the_test_images": 0.833483957518105
+  },
+  {
+   "step": 350,
+   "noise_strength": 0.6929161258815125,
+   "distance": 4.32568115120698,
+   "distance_in_units_of_the_test_images": 0.7679178326303887
+  },
+  {
+   "step": 400,
+   "noise_strength": 0.620532982359675,
+   "distance": 3.9819117707577774,
+   "distance_in_units_of_the_test_images": 0.7068900711446436
+  },
+  {
+   "step": 450,
+   "noise_strength": 0.5557110995307354,
+   "distance": 3.662680265125309,
+   "distance_in_units_of_the_test_images": 0.6502184031821958
+  },
+  {
+   "step": 500,
+   "noise_strength": 0.49766061582632004,
+   "distance": 3.25926476814684,
+   "distance_in_units_of_the_test_images": 0.5786019471235292
+  },
+  {
+   "step": 550,
+   "noise_strength": 0.4456741798998999,
+   "distance": 2.5858144380598813,
+   "distance_in_units_of_the_test_images": 0.45904747702110443
+  },
+  {
+   "step": 599,
+   "noise_strength": 0.4,
+   "distance": 0.4837655048139676,
+   "distance_in_units_of_the_test_images": 0.08588061509212987
+  }
+ ]
+}

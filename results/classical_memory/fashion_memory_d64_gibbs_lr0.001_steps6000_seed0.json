@@ -1,0 +1,32 @@
+{
+ "name": "fashion",
+ "d": 64,
+ "state": "gibbs",
+ "seed": 0,
+ "learning_rate": 0.001,
+ "steps": 6000,
+ "beta": 0.0849382047691523,
+ "trained_parameters": 50880,
+ "final_loss": 21.057515300428207,
+ "validation_loss": 22.238514900494295,
+ "accuracy": 0.8278,
+ "accuracy_independent_classifier": 0.8314,
+ "test_images_nearest_neighbour": 4.833586639823654,
+ "runs": {
+  "g=3": {
+   "R": 0.671,
+   "V": 0.20077118982573708,
+   "distinct_images": 1000
+  },
+  "g=10": {
+   "R": 0.874,
+   "V": 0.08053022169513581,
+   "distinct_images": 1000
+  },
+  "g=40": {
+   "R": 0.967,
+   "V": 0.06815632995578934,
+   "distinct_images": 1000
+  }
+ }
+}
